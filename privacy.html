@@ -17,78 +17,97 @@
     </header>
 
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: July 1, 2026</div>
+    <div class="updated">Last updated: September 11, 2026</div>
 
     <p>nFluencer ("the app") is a content creation tool made by HenleyTech
-    ("we", "us"). This policy explains what information the app handles, where
-    it goes, and the choices you have. The short version: <strong>your videos
-    stay on your device and in your own photo library</strong> — we never
-    receive, store, or view them.</p>
+    ("we", "us"). This policy explains the current studio update. Feature
+    availability depends on your app version, iPhone and Apple account.
+    Camera capture, presets and local photo adjustments run on your device.
+    Optional Apple and connected-service features have the separate data flows below.</p>
 
-    <h2>1. Your videos, audio, and voice</h2>
-    <ul>
-      <li><strong>Recording and editing happen on your device.</strong>
-      Finished videos are saved only to your own Photos library (the
-      "nFluencer Studio" album). They are never uploaded to us.</li>
-      <li><strong>Captions transcription</strong> uses Apple's on-device
-      speech recognition. Your recordings are not sent to us for
-      transcription.</li>
-      <li><strong>Voiceover ("Personal Voice")</strong> uses Apple's on-device
-      Personal Voice feature. Your voice model is created and managed by iOS,
-      stays under Apple's control on your device, and is never transmitted to
-      us.</li>
-    </ul>
+    <h2>1. Photos, videos, audio and local editing</h2>
+    <p>You choose which photos and videos to import. Camera capture, presets,
+    face and body adjustments, makeup, hair painting and video looks are processed
+    on your device. Face landmarks and person masks help apply those edits; the
+    local tools do not send those analysis results to a cloud service. Finished
+    copies are saved to your Photos library, including the nFluencer Studio album.
+    Your Apple Photos and iCloud settings control any syncing by Apple.</p>
+    <p>Voiceover records your narration while a selected video plays, then
+    combines it with the video on your device. Captions and script following
+    use Apple speech recognition. Processing may use Apple's servers when local
+    recognition is unavailable for a language or device. The app requests speech
+    recognition permission before using that service.</p>
 
-    <h2>2. AI writing features</h2>
-    <p>Some optional features generate text for you: AI script drafts, post
-    copy (captions/descriptions for your posts), and clip moment suggestions.
-    When you use these features, the text you provide — such as a topic,
-    prompt, or the transcript of a video you choose to process — is sent to
-    our backend service and forwarded to a third-party AI provider to generate
-    the result. This content is used only to produce your result; we do not
-    use it to train AI models, build a profile of you, or sell it. If you
-    never use these features, no content leaves your device this way.</p>
-    <p>If you choose to add your own AI provider API key in Settings, it is
-    stored securely in your device's Keychain and used only to make requests
-    you initiate directly to that provider.</p>
+    <h2>2. Apple AI and optional connected services</h2>
+    <p><strong>Apple is the default for AI writing.</strong> On compatible devices,
+    Apple Foundation Models helps draft scripts and post text. If unavailable,
+    the app can provide editable local templates. Saved third-party credentials
+    alone do not enable connected text AI.</p>
+    <p><strong>Connected text AI is optional and off by default.</strong> You must
+    enter your own connection credentials and enable it in Settings. If Apple
+    cannot produce the requested text, the app may send your prompt or selected
+    transcript and relevant Brand Voice details to your configured service,
+    then to Claude if you also configured a Claude developer key and the service
+    did not return a result. You can turn this permission off at any time.
+    Manual studio-profile sync, when configured and requested, sends profile and
+    studio metadata to your chosen service.</p>
+    <p><strong>Photo AI is a separate choice.</strong> On supported iPhones and
+    iOS versions, Apple's Image Playground can edit a photo using Apple-managed
+    processing, including Private Cloud Compute. Apple controls availability,
+    account limits and its processing terms. nFluencer's Apple option does not
+    enable an external Image Playground provider.</p>
+    <p>If you select a connected photo service, the app asks for confirmation
+    before each upload and identifies its address. It sends a resized copy of
+    your currently edited photo and your request. Re-encoding removes the source
+    photo's location and camera metadata; information visible in the picture
+    remains in the image. Your chosen service determines its downstream AI
+    providers, retention and billing rules. The reference nFluencer service
+    forwards photo-edit requests through OpenRouter to Google AI Studio; its
+    photo handler does not persist uploaded photos or prompts. This does not
+    establish the retention practices of providers or a service operated by
+    someone else. Check those services' policies before connecting.</p>
+    <p>Connection keys are stored in the iPhone Keychain. They are not included
+    with the app. Removing a key disables that connection; changing a custom
+    service address requires a new key. A normal account password or paid chat
+    subscription is not a developer-service credential. Connected services may
+    charge their account holder even when a request is canceled after processing starts.</p>
 
     <h2>3. Analytics and notifications</h2>
-    <p>The app uses Google Firebase for basic analytics (such as which
-    features are used and on what kind of device), crash reporting, and push
-    notifications. This involves standard device identifiers and usage events,
-    handled per <a href="https://firebase.google.com/support/privacy"
-    target="_blank" rel="noopener">Google's Firebase privacy
-    documentation</a>. We do not sell this data.</p>
+    <p>The app uses Google Firebase Analytics and Messaging for app usage
+    information and notifications. These services may handle device identifiers,
+    app-instance identifiers, usage events and notification tokens. Their handling
+    is described in <a href="https://firebase.google.com/support/privacy"
+    target="_blank" rel="noopener">Google's Firebase privacy documentation</a>.
+    We do not sell this data. Push notifications require your permission.</p>
 
-    <h2>4. Purchases</h2>
-    <p>Subscriptions and purchases are processed entirely by Apple through the
-    App Store. We never see your payment details. We receive only an
-    anonymous confirmation of your subscription status so the app can unlock
-    Pro features.</p>
+    <h2>4. Payments and account limits</h2>
+    <p>The current studio update is free: nFluencer does not enforce a Pro paywall,
+    watermark, paid quality cap or AI script quota. Apple AI availability and usage
+    limits are separate. Optional connected services use your own credentials and
+    their account holder covers their charges; no connected-service credits are
+    sold by this app. Any existing App Store subscription can be managed in your
+    Apple account. We do not receive your payment card details.</p>
 
-    <h2>5. Device permissions the app asks for</h2>
+    <h2>5. Device permissions</h2>
     <ul>
-      <li><strong>Camera & Microphone</strong> — to record your videos.</li>
-      <li><strong>Photo Library</strong> — to save finished videos and let you
-      import videos for captioning or voiceover.</li>
-      <li><strong>Speech Recognition</strong> — to generate captions
-      on-device.</li>
-      <li><strong>Notifications</strong> (optional) — for app updates and
-      tips.</li>
+      <li><strong>Camera and Microphone</strong> — to take selfies, record videos and narration.</li>
+      <li><strong>Photos</strong> — to open selected media, show your saved work and save new copies.</li>
+      <li><strong>Speech Recognition</strong> — to create captions and follow your script, with possible Apple server processing.</li>
+      <li><strong>Notifications</strong> — optional app notifications.</li>
     </ul>
-    <p>Each permission is requested only when the related feature needs it,
-    and the app works without the optional ones.</p>
+    <p>You can manage permissions in iOS Settings. Features that need a denied
+    permission will be unavailable; other local editing tools remain usable.</p>
 
-    <h2>6. Data retention and your choices</h2>
-    <ul>
-      <li>Your videos are yours: delete them from your Photos library at any
-      time — we have no copy.</li>
-      <li>Content sent to AI writing features is processed to generate your
-      result and not retained by us afterwards.</li>
-      <li>You can reset the app's local data by deleting the app.</li>
-      <li>To ask about or request deletion of any analytics data associated
-      with your device, contact us at the email below.</li>
-    </ul>
+    <h2>6. Retention and your choices</h2>
+    <p>Delete saved media in Photos and manage any iCloud copies through Apple.
+    Scripts, Brand Voice, favorites and posted-state metadata are stored locally
+    unless you explicitly use configured profile sync. Removing the app removes
+    its local container, but does not remove saved Photos, server-side copies or
+    necessarily Keychain entries. Remove connection keys in Settings when you
+    want to disconnect them. Deleting an edit locally does not recall a request
+    already sent to Apple or a connected service. Their policies govern retained
+    processing data. Contact the relevant service for its deletion options, and
+    contact us below about app analytics or privacy questions.</p>
 
     <h2>7. Children</h2>
     <p>nFluencer is not directed at children under 13, and we do not knowingly
